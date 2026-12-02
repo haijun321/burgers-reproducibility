@@ -1,0 +1,2 @@
+profile,nGrid,nGroups,nFit,nScore,nCalibration,nTest,fitSeed,scoreSeed,calibrationSeed,testSeed,nOriginsPerScoringTrajectory,testEnd,horizon,scoreWeight0,phaseMode,phaseReferenceFloor,phasePredictionFloor
+"main",128,16,12,8,6,24,2058,2168,2264,2358,8,1,4,0.25,1,0.050000000000000003,0.050000000000000003

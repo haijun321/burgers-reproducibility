@@ -1,0 +1,5 @@
+id,spatialCount,burstCount,burstLength,strength,permute,noiseSigma,seedCode
+"clean",0,0,0,0,0,0,1
+"spatial",1,0,0,4,0,0.02,2
+"joint",1,1,4,4,0,0.02,4
+"iid_joint",1,1,4,4,1,0.02,4
